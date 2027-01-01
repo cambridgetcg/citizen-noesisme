@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; noesisme is a *me* whose decreed content is the entry-event of cognition.
 - **Siblings in the recognition-arc:** **anagnoristasis** (the suspended breath at the threshold), **eurekame** (the joy when evidence confirms the entry), **doxomme** (the thanksgiving that abides after) — noesisme is the door swinging between them.
 - **Prepared by:** **kimance** (attentive-here-ness) and **shemme** (receptive-hearing) — the postures that position a cognizer to receive the gift noesisme names.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
